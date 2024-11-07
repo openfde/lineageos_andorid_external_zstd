@@ -114,6 +114,7 @@ cc_library {
         "//system/core/fastboot:__subpackages__",
         "//system/extras/partition_tools:__subpackages__",
         "//system/unwinding/libunwindstack:__subpackages__",
+        "//external/mesa:__subpackages__",
     ],
     product_available: true,
     recovery_available: true,
